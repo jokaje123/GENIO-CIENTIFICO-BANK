@@ -1,0 +1,1 @@
+console.log("GENIO CIENTIFICO BANK iniciado");
